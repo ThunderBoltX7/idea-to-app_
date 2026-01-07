@@ -1,0 +1,7 @@
+{
+  "name": "Idea to App",
+  "description": "A professional platform to turn your ideas into functional websites, apps, or AI tools, offering project tracking, real-time chat, and shareable project deliveries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
